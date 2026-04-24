@@ -22,4 +22,8 @@ Este proyecto es parte de mi enfoque en la Transformación Digital y la optimiza
 
 Autor
 Karen Estrada
-https://github.com/user-attachments/assets/340b1ef0-531f-46f9-be2e-8e1efe294dae
+
+
+
+https://github.com/user-attachments/assets/ed51474c-b0fd-4d1e-bee5-5310b76b64fa
+
