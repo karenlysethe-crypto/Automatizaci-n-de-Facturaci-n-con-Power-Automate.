@@ -1,9 +1,4 @@
 De procesos manuales a flujos inteligentes: Automatización de Facturación con Power Automate.
-
-
-https://github.com/user-attachments/assets/87142320-8e21-4a93-9192-3a957379b8a6
-
-
 Como estudiante de Ingeniería Industrial, entiendo que el tiempo es el recurso más valioso en cualquier operación. Recientemente, identifiqué un "cuello de botella" común en las áreas administrativas: el registro manual de facturas recibidas por correo electrónico. 😵‍💫
 
 Para solucionar esto, diseñé e implementé un flujo de Automatización Robótica de Procesos (RPA) utilizando la Power Platform de Microsoft.
@@ -27,3 +22,4 @@ Este proyecto es parte de mi enfoque en la Transformación Digital y la optimiza
 
 Autor
 Karen Estrada
+https://github.com/user-attachments/assets/340b1ef0-531f-46f9-be2e-8e1efe294dae
